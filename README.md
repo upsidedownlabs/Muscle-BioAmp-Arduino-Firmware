@@ -17,6 +17,8 @@ Firmware for Muscle BioAmp hardware from Upside Down Labs
 |12 | [2CH_EMG_PY_Controller](12_2CH_EMG_PY_Controller)| An EMG game Controller to play games using hand gestures using Arduino and Python |
 |13 | [2CH_EMG_HID_Controller](13_2CH_EMG_HID_Controller)| An EMG game Controller to play games using hand gestures using only Arduino R4 |
 |14 | [2CH_EMG_BioArm_Wrestling](14_2CH_EMG_BioArm_Wrestling) | A two-player EMG-powered arm wrestling game where players compete by controlling a servo claw using their muscle activity through a live web interface |
+|15 | [EMG_Phone_Control](15_EMG_Phone_Control) | Control a phone or tablet with forearm muscle gestures, using Arduino R4 as a USB keyboard |
+|16 | [EMG_Gameboy](16_EMG_Gameboy) | A two-player muscle-controlled game console with 4 games on an 8x8 NeoPixel matrix |
 
 
 Compatibility of various boards with different sensors
